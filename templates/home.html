@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>EduHub - Home</title>
+</head>
+<body>
+    <h1>Welcome to EduHub 🎓</h1>
+    <h2>Available Courses:</h2>
+    <ul>
+        {% for key, course in courses.items() %}
+        <li><a href="/course/{{key}}">{{course.title}}</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
